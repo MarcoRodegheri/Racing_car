@@ -1,6 +1,6 @@
 # Tarmo5 — 3D Printed RC Car
 
-By [Marco Antônio De Carli Rodegheri](https://github.com/MarcoRodegheri) | LSA - Autonomous Systems Laboratory (Laboratório de Sistemas Autônomos) at PUCRS
+By [Marco Antônio De Carli Rodegheri](https://github.com/MarcoRodegheri) | LSA - Laboratório de Sistemas Autônomos | PUCRS - Pontifícia Universidade Católica
 
 ![Assembled Tarmo5](images/Tarmo5.jpeg) 
 
