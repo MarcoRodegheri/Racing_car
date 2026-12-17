@@ -23,7 +23,7 @@ I gathered improvements that other creators had made for the Tarmo5, such as rei
 
 ## About the project
 
-This build is based on the [Engineering Nonsense project](https://www.printables.com/model/348623-3d-printed-rc-car-tarmo5/files), and the assembly follows his [video tutorial series](https://www.youtube.com/watch?v=cUGfVkaP9bc&list=PLaiGNg1YBwrozUtk9eJII2MJNWrulZJaS). The author also provides a [spreadsheet listing the required mechanical and electronic components](https://docs.google.com/spreadsheets/d/1FiaM-m8IiTzrS4ObYQ_3iOpfYhyfHyuPomcQWNm2htU/edit?gid=0#gid=0).
+This build is based on the [Engineering Nonsense project](https://www.printables.com/model/348623-3d-printed-rc-car-tarmo5/files), and the assembly follows his [video tutorial series](https://www.youtube.com/watch?v=cUGfVkaP9bc&list=PLaiGNg1YBwrozUtk9eJII2MJNWrulZJaS). The author also provides a [spreadsheet](https://docs.google.com/spreadsheets/d/1FiaM-m8IiTzrS4ObYQ_3iOpfYhyfHyuPomcQWNm2htU/edit?gid=0#gid=0) listing the required mechanical and electronic components. 
 
 To make the assembly easier, I created a spreadsheet that brings together and organizes every part the project needs: printed, mechanical and electronic. It is meant to serve as your guide throughout the build. I also put together a folder containing every 3D printed part, so you don't have to download files from several different creators.
 
