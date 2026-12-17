@@ -2,7 +2,7 @@
 
 By [Marco Antônio De Carli Rodegheri](https://github.com/MarcoRodegheri) | LSA - Autonomous Systems Laboratory (Laboratório de Sistemas Autônomos) at PUCRS
 
-![Assembled Tarmo5](images/Tarmo5.jpeg)
+![Assembled Tarmo5](images/Tarmo5.jpeg) 
 
 This project unifies and improves the **3D Printed RC Car Tarmo5**, originally designed by **Engineering Nonsense**: a fully 3D printed RC car capable of exceeding 60 km/h, designed to be printed in PLA and TPU.
 
