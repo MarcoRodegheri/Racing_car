@@ -2,11 +2,11 @@
 
 By [Marco Antônio De Carli Rodegheri](https://github.com/MarcoRodegheri) | LSA - Autonomous Systems Laboratory (Laboratório de Sistemas Autônomos) at PUCRS
 
-![Assembled Tarmo5](images/tarmo5.jpg)
+![Assembled Tarmo5](/images/tarmo5.jpg)
 
-This project aims to unify and improve the **3D Printed RC Car Tarmo5**, originally made by **Engineering Nonsense**: a 3D printed RC car that can go over 60 km/h, designed to be printed in PLA and TPU.
+This project unifies and improves the **3D Printed RC Car Tarmo5**, originally designed by **Engineering Nonsense**: a fully 3D printed RC car capable of exceeding 60 km/h, designed to be printed in PLA and TPU.
 
-I researched and found improvements, such as reinforced parts, that other creators made for the Tarmo5, brought everything together into a single project, and also made some improvements of my own.
+I gathered improvements that other creators had made for the Tarmo5, such as reinforced parts, combined them into a single project, and added some improvements of my own.
 
 ## Table of Contents
 
@@ -23,11 +23,11 @@ I researched and found improvements, such as reinforced parts, that other creato
 
 ## About the project
 
-I used the [Engineering Nonsense project](https://www.printables.com/model/348623-3d-printed-rc-car-tarmo5/files) as a base, along with his [tutorial videos](https://www.youtube.com/watch?v=cUGfVkaP9bc&list=PLaiGNg1YBwrozUtk9eJII2MJNWrulZJaS) for the assembly. The author also has a [spreadsheet with the required mechanical and electronic parts](https://docs.google.com/spreadsheets/d/1FiaM-m8IiTzrS4ObYQ_3iOpfYhyfHyuPomcQWNm2htU/edit?gid=0#gid=0).
+This build is based on the [Engineering Nonsense project](https://www.printables.com/model/348623-3d-printed-rc-car-tarmo5/files), and the assembly follows his [video tutorial series](https://www.youtube.com/watch?v=cUGfVkaP9bc&list=PLaiGNg1YBwrozUtk9eJII2MJNWrulZJaS). The author also provides a [spreadsheet listing the required mechanical and electronic components](https://docs.google.com/spreadsheets/d/1FiaM-m8IiTzrS4ObYQ_3iOpfYhyfHyuPomcQWNm2htU/edit?gid=0#gid=0).
 
-To help with the assembly, I made a spreadsheet that unifies and organizes all the required parts: printed, mechanical and electronic. The idea is for it to be your guide throughout the project. Also, to make downloading the 3D parts easier, I created a folder with all the required parts, so you don't have to search through different creators.
+To make the assembly easier, I created a spreadsheet that brings together and organizes every part the project needs: printed, mechanical and electronic. It is meant to serve as your guide throughout the build. I also put together a folder containing every 3D printed part, so you don't have to download files from several different creators.
 
-The tutorial is divided into parts, so I followed the same idea in the spreadsheet and in the 3D parts folder: each part contains what is needed for that stage of the project.
+Since the tutorial is split into parts, the spreadsheet and the 3D parts folder follow the same structure: each part contains everything needed for that stage of the build.
 
 ### Spreadsheet
 
@@ -35,20 +35,20 @@ The spreadsheet is organized into the following columns:
 
 | Column | Description |
 |---|---|
-| **Tutorial Part** | Identifies each part according to the assembly tutorial. **P18** has no tutorial, since the body shell is not original and is completely optional (looking at other creators' projects can help). |
-| **#** | Identifies each piece within each part. |
-| **Parts** | Name of the piece/component. Some 3D parts have somewhat odd names because I kept the names used by the other creators, which makes them easier to find if you need to search for the part. |
-| **Type** | Type of part: 3D printed, mechanical or electronic. |
-| **3D part** | Whether the part is *original* (made by the creator), *reinforced* (improved by another creator) or *redesigned* (redesigned by me). |
-| **Missing** | To mark each part that still needs to be printed/bought. |
-| **Done** | To mark each part that has already been printed/bought. |
-| **QTY** | Required quantity. If there is only one number (e.g. `2`), the part is only used in that part. If there are two numbers (e.g. `2 / 4`), it means: quantity used in that part / total quantity in the whole project. |
-| **Ideal material** | Whether the printed part should be TPU or PLA. |
-| **Link** | Link to buy the mechanical and electronic parts (same links as the creator). |
+| **Tutorial Part** | The part of the assembly tutorial the item belongs to. **P18** has no tutorial, since the body shell is not part of the original design and is entirely optional (other creators' projects are a good reference). |
+| **#** | The item's number within its part. |
+| **Parts** | Name of the part or component. Some 3D parts have unusual names because I kept the names used by their original creators, which makes them easier to find if you need to look them up. |
+| **Type** | Part type: 3D printed, mechanical or electronic. |
+| **3D part** | Whether the part is *original* (designed by the creator), *reinforced* (improved by another creator) or *redesigned* (modified by me). |
+| **Missing** | Mark the parts that still need to be printed or purchased. |
+| **Done** | Mark the parts that have already been printed or purchased. |
+| **QTY** | Quantity required. A single number (e.g. `2`) means the part is only used in that stage. Two numbers (e.g. `2 / 4`) mean: quantity used in that stage / total quantity required for the whole project. |
+| **Ideal material** | Whether the printed part should be made in TPU or PLA. |
+| **Link** | Where to buy the mechanical and electronic components (same links provided by the original creator). |
 
 ### Folder
 
-The folder is divided into the tutorial parts and contains all the `.stl` files of the 3D printed parts needed for each part and for the whole project. The files are numbered and named according to the spreadsheet.
+The folder is organized by tutorial part and contains every `.stl` file needed for each stage and for the complete project. Files are numbered and named to match the spreadsheet.
 
 ### Tutorial
 
@@ -58,48 +58,48 @@ The folder is divided into the tutorial parts and contains all the `.stl` files 
 
 ## Redesigned parts
 
-I redesigned some parts because I needed to adapt to the materials we had available, and also so the parts would work better.
+I redesigned some parts to adapt them to the materials we had available, and to make them work more reliably.
 
-- **FRONT WHEEL SPACER TIGHT FIT - C10:** made tighter, since they didn't grip the parts properly and left them loose.
-- **PINION GEAR - C08:** now fits directly onto the motor, transmitting the torque directly. I did this because when I attached the 3D part to the motor shaft, it often slipped and the car didn't move.
-- **FRONT AXLE EXTENDED - C09:** since the wheels we used were too small, the front bearing hub touched the wheel and it wouldn't spin. To fix this, I extended the front axle.
-- **END CHASSIS - B06:** I increased the space around the threaded rods, because with the original dimensions I couldn't tighten the nuts properly.
-- **Skull** (`Front_skull_mount_v3_M4`, `M4_screw_cap`, `Skull_front`, `Skull_front_LSA_PUCRS`, `LSA_PUCRS_logo`, `Skull_back`, `Skull_back_LSA_PUCRS`, `Top_connector` and `Side_connector`): I redesigned everything related to the body shell, since I reduced its dimensions. The parts are the same, just adapted to the new size (purely aesthetic). I also made a version of the body with the LSA logo for the lab.
+- **FRONT WHEEL SPACER TIGHT FIT - C10:** tightened the fit, since the original spacers didn't hold firmly and left the parts loose.
+- **PINION GEAR - C08:** now mounts directly onto the motor, transferring torque straight from it. With the original design, the printed gear often slipped on the motor shaft and the car wouldn't move.
+- **FRONT AXLE EXTENDED - C09:** the wheels we used were too small, so the front bearing hub rubbed against the wheel and kept it from turning. Extending the front axle solved the problem.
+- **END CHASSIS - B06:** added clearance around the threaded rods, since the original dimensions didn't leave enough room to tighten the nuts properly.
+- **Skull** (`Front_skull_mount_v3_M4`, `M4_screw_cap`, `Skull_front`, `Skull_front_LSA_PUCRS`, `LSA_PUCRS_logo`, `Skull_back`, `Skull_back_LSA_PUCRS`, `Top_connector` and `Side_connector`): I redesigned every part of the body shell to make it smaller. The parts are the same, only scaled to the new dimensions (a purely aesthetic change). I also made a version of the body featuring the LSA logo for the lab.
 
 ---
 
 ## Assembly tips
 
-- Improvising or working with what you have works, it depends a lot on your creativity.
-- Use a drill to open up a spot where needed or to enlarge a hole if you use bigger screws.
-- Use metal inserts if you need smaller screws.
-- Some parts need to be held very firmly in the plastic: heating nuts and screws to slightly melt the plastic and press them in works really well.
-- I used some extra nuts to properly secure screws and parts, since I had problems with parts falling off or coming loose.
-- Use a **servo with metal gears**. I broke 2 plastic ones, and the steering is much better.
-- If the tire you use doesn't come glued to the wheel, glue it (super glue). In my case there was so much power that the tires slipped off the wheels. Also make a vent hole in the wheel with a needle or something very small.
+- Improvising with what you have works well — a bit of creativity goes a long way.
+- Use a drill to open up space where needed, or to widen holes if you are using larger screws.
+- Use threaded metal inserts if you need smaller screws.
+- For parts that need to be held very firmly in the plastic, heat the nuts or screws so they slightly melt the plastic as you press them in. This works really well.
+- I added extra nuts in several places to secure screws and parts, since some of them kept falling off or coming loose.
+- Use a **metal-gear servo**. I broke two servos with plastic gears, and steering is noticeably better with metal ones.
+- If your tires aren't pre-glued to the wheels, glue them with super glue. The motor had so much power that the tires were slipping off the rims. Also drill a small vent hole in each wheel with a needle or something similarly thin.
 
 ---
 
 ## How to use - LSA
 
-1. Grab the lab's **FrSky** controller, labeled "RC Car" on the box, and select the **RC car** profile. It will connect to the car.
-   - The **left** stick is steering and the **right** stick is the throttle (I swapped them from the usual layout because of accidents with the throttle getting stuck on full).
-2. Put a battery in the car (the one I used was a **LiPo 3S 11.1V 5200mAh**), connect the power cable and turn it on with the switch on the side.
+1. Take the lab's **FrSky** transmitter (the box labeled "RC Car") and select the **RC car** profile. It will connect to the car automatically.
+   - The **left** stick controls steering and the **right** stick controls throttle. This is reversed from the usual layout, because the throttle getting stuck at full power caused some accidents.
+2. Install a battery (I used a **3S 11.1V 5200mAh LiPo**), connect the power cable and turn the car on using the switch on the side.
 3. Have fun :)
 
 ---
 
 ## Future ideas
 
-- Print the body shell (only the skull itself is missing). Print the 2 halves and glue them and the connectors together from the inside.
-- Mount a camera on the car and do a virtual tour. Someone suggested using a Raspberry Pi for this (the body has some extra space inside to attach things).
-- Adjust the steering alignment. I cut the **steering link**, which connects the servo to the wheel, in half and put a threaded rod between the two halves, because I couldn't get the car to drive 100% straight: it always pulls slightly to one side. To fix it, loosen the wheel screw and rotate the steering link. This increases or decreases the distance to the wheel, making it straighter. It would be like adjusting the toe on a real car. But it's not really a problem, it drives very well as it is.
+- Print the body shell (only the skull itself is still missing). Print both halves, then glue them together along with the connectors on the inside.
+- Mount a camera on the car for virtual tours. A Raspberry Pi was suggested for this, and there is extra room inside the body shell to mount components.
+- Fine-tune the steering alignment. I cut the **steering link** (which connects the servo to the wheel) in half and joined the two halves with a threaded rod, because I couldn't get the car to track perfectly straight: it always pulls slightly to one side. To adjust it, loosen the wheel screw and rotate the steering link. This lengthens or shortens the link, straightening the wheel — similar to adjusting the toe on a real car. That said, it isn't really a problem; the car drives very well as it is.
 
 ---
 
 ## Credits and other creators' projects
 
-This project was only possible thanks to the work of these creators. All the parts that weren't redesigned by me come from here:
+This project would not have been possible without the work of these creators. Every part that I did not redesign comes from one of the following:
 
 - [3D Printed RC Car Tarmo5 — Engineering Nonsense](https://www.printables.com/model/348623-3d-printed-rc-car-tarmo5/files)
 - [Tarmo5 Mods — Reinforce all the frequently breaking parts](https://www.printables.com/model/424220-tarmo5-mods-reinforce-all-the-frequently-breaking-/files)
@@ -112,18 +112,18 @@ This project was only possible thanks to the work of these creators. All the par
 
 ## Personal notes
 
-I couldn't print the body shell because we only had ABS filament and the print kept failing.
+I wasn't able to print the body shell, since ABS was the only filament we had and the prints kept failing.
 
-The RC car was printed mostly in PETG, with a few parts in PLA and ABS.
+Most of the car was printed in PETG, with a few parts in PLA and ABS.
 
-This was my first project at the LSA. I had no knowledge at all about 3D printing and related things, but I learned a lot. It's a simple project, but getting it to work 100% is much harder than it looks, fixing the problems I ran into along the way. My job was to revive the car, which was broken and not working: I had to reprint 38 parts (75% of the RC car) and could only reuse 13 parts (25%). On top of that, I added and improved what is described above.
+This was my first project at the LSA. I started with no experience in 3D printing or anything related, and learned a great deal along the way. It may look like a simple project, but getting it to work 100% — and fixing every problem that came up — is much harder than it seems. My task was to bring the car back to life, as it was broken and no longer working: I had to reprint 38 parts (75% of the car) and could only salvage 13 (25%), in addition to the improvements and additions described above.
 
-It's a lot of fun to drive the RC car once it's done! I was only able to use it inside the lab, so I couldn't measure its top speed — it's supposed to reach 64 km/h.
+The car is a lot of fun to drive once it's finished! I only got to drive it inside the lab, so I couldn't measure its top speed — it should reach around 64 km/h.
 
 ---
 
 ## Acknowledgments
 
-I would like to thank **Professor Anderson Roberto Pinheiro Domingues, PhD,** for the opportunity to work at the LSA, on this project, and to grow. With this project I truly discovered which area of computing I like. Professor, you were very important to me! Thank you!
+I would like to thank **Professor Anderson Roberto Pinheiro Domingues, PhD,** for the opportunity to work at the LSA on this project and to grow along the way. Through this project I truly discovered which field of computing I'm passionate about. Professor, you have been very important to me. Thank you!
 
-Also to the LSA team, who were with me during the project and helped me develop it.
+I would also like to thank the LSA team, who were with me throughout the project and helped me develop it.
